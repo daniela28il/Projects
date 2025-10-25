@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/css/bootstrap.min.css" integrity="sha384-rwoIResjU2yc3z8GV/NPeZWAv56rSmLldC3R/AZzGRnGxQQKnKkoFVhFQhNUwEyJ" crossorigin="anonymous">
+<script src="https://code.jquery.com/jquery-3.1.1.slim.min.js" integrity="sha384-A7FZj7v+d/sdmMqp/nOQwliLvUsJfDHW+k9Omg/a/EheAdgtzNs3hpfag6Ed950n" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/tether/1.4.0/js/tether.min.js" integrity="sha384-DztdAPBWPRXSA/3eYEEUWrWCy7G5KFbe8fFjk5JAIxUYHKkDx6Qin1DkWx51bBrb" crossorigin="anonymous"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0-alpha.6/js/bootstrap.min.js" integrity="sha384-vBWWzlZJ8ea9aCX4pEW3rVHjgjt7zpkNpZk+02D9phzyeVkE+jo0ieGizqPLForn" crossorigin="anonymous"></script>
+
+<style>
+@font-face {
+   font-family: 'SansationLight';
+   src: url('./FontSansationLight/SansationLight.eot');
+   src: local('SansationLight'), url('./FontSansationLight/SansationLight.woff') format('woff'), url('./FontSansationLight/SansationLight.ttf') format('truetype');
+}
+* {box-sizing: border-box}
+
+/* Set height of body and the document to 100% */
+body, html {
+    height: 120%;
+    margin: 0;
+    font-family: 'SansationLight' !important;
+    background-image: url("../static/background3.jpg");
+		background-attachment: fixed;
+}
+
+/* Bara de navigare intre html-uri */
+.tablink {
+   font-weight: bold;
+   font-family: 'SansationLight' !important;
+    background-color: #A2D4F2;                      
+    color: #8A79AF;
+    float: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    padding: 12px 12px;
+    font-size: 17px;
+    width: 16.665%;
+}
+
+/*tabul in apasare*/
+.tablink:hover {
+    background-color: #3761BA;
+    color: white;
+}
+.tabcontent {
+    color: #FFFD92;
+    padding: 100px 30px;
+    height: 100%;
+}
+
+table, th, td {
+    border: 5px solid black;
+    background-color:#9CCAEF;
+    border-collapse: collapse;
+    border-color: FFFD92;
+    text-align: center;
+}
+th, td {
+    padding: 15x;
+}
+
+.radiotext {
+    margin: 100px 100px 0px 0px;
+}
+
+/* Style the tab content (and add height:100% for full page content) */
+.tabcontent {
+    color: black;
+    padding: 100px 30px;
+    height: 100%;
+}
+
+#Consilieri { 
+		background-image: url("D:/an3/Sem1/BD/model tema de casa/templates/background.jpg");
+		background-attachment: fixed;
+		
+		}
+#Partide { background-color: rgb(22,22,22));}
+#Comisii {background-color: rgb(22,22,22);}
+#Pontaje {background-color: rgb(22,22,22);}
+</style>
+</head>
+<body>
+  <a href="prajituri"><button class="tablink" >Prăjituri</button></a>
+  <a href="stoc"><button class="tablink" >Stoc</button></a>
+  <a href="furnizori"><button class="tablink">Furnizori</button></a>
+  <a href="ingrediente"><button class="tablink">Ingrediente</button></a>   
+  <a href="retete"><button class="tablink">Rețete</button></a>
+  <a href="livrare"><button class="tablink" style="background:#3761BA; color: white">Livrare</button></a>
+  <div id="Consilieri" class="tabcontent">
+ <br>
+   <center>
+  		 <h1 id="h3"><p><b>Livrare</b></p> </h1>
+  		<table style="width:80%">
+		<br><br>
+    
+        
+      </div>
+     
+      <table style="width:80%">
+         <tr>
+             <th>ID</th>
+             <th>Data_Livrarii</th>
+             <th>Cantitate</th>
+             <th>Prajituri_id</th>
+           <th>Anulare Livrare</th>
+           </tr>
+   {% for livrare in livrari %}
+         <tr>
+             <td>{{livrare["id"]}}</td>
+             <td>{{livrare["data_livrarii"]}}</td>
+             <td>{{livrare["cantitate"]}}</td>
+             <td>{{livrare["prajituri_id"]}}</td>
+      <td>
+      <form class="was-validated" method="POST" action="/delLivrare">
+                  <button type="submit" name="id" value="{{livrare['id']}}" class="btn btn-primary">Anulează</button>
+                </form>
+          </td>
+         </tr>
+         {% endfor %}
+        </table>
+      <br><br><br>
+  </center>
+				
+  <div id="Consilieri" class="tabcontent">
+	<center>
+		  <br>
+  		<h1 id="h3"><p><b>Adaugă Livrare</b></p> </h1>
+      <br><br><br>
+      <form class="was-validated" method="POST" action="/adLivrare">
+	   <div class="row">
+ 		  <div class="col-md-6 mb-3">
+           	 <label for="validationServer01"><h2 id="h2"><p><b>Id</b></p> </h2></label>
+           	 <input name="id" type="number" class="form-control is-valid" id="validationServer01" placeholder="ex. 7 " required>
+       				   </div>
+		 </br>
+
+		  <div class="col-md-6 mb-3">
+            <label for="validationServer01"><h2 id="h2"><p><b>Data Livrarii</b></p> </h2></label>
+            <input name="data_livrarii" type="text" class="form-control is-valid" id="validationServer01" placeholder="ex. 12.2.2022" required>
+          </div>
+		 </br>
+
+		  <div class="col-md-6 mb-3">
+            <label for="validationServer01"><h2 id="h2"><p><b>Cantitate</b></p> </h2></label>
+            <input name="cantitate" type="number" class="form-control is-valid" id="validationServer01" placeholder="ex. 22" required>
+          </div>
+		 </br>
+		 
+		  <div class="col-md-6 mb-3">
+            <label for="validationServer01"><h2 id="h2"><p><b>ID_Prajitura</b></p> </h2></label>
+            <input name="prajituri_id" type="number" class="form-control is-valid" id="validationServer01" placeholder="ex. 12" required>
+          </div>
+		 </br>
+
+            <div class="row">
+           <div class="col-md-6 mb-3">
+            <label for="validationServer01">Denumire Prajitura</label>
+            <select name="denumirep" class="custom-select d-block my-3">
+              <option value="">Alege denumire prajitura</option>
+              {% for com in prajituri %}
+                <option value="{{com}}">{{com}}</option>
+              {% endfor %}
+            </select>
+          </div>
+        <button class="btn btn-primary" type="submit">Adaugă Livrare</button>
+      </form>
+          </center>  
+
+</body>
+</html> 

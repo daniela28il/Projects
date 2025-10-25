@@ -1,0 +1,43 @@
+<form id="form" method="post" action="/api/utilizatori">
+
+    <fieldset>
+        <legend class="align">Informații generale</legend>
+        <label for="numeU">Nume utilizator</label><br>
+        <input type="text" id="numeU" name="numeU"><br>
+        <label for="parola">Parola</label><br>
+        <input type="password" id="parola" name="parola"><br>
+        <label for="nume">Nume</label><br>
+        <input type="text" id="nume" name="name"><br>
+        <label for="prenume">Prenume</label><br>
+        <input type="text" id="prenume" name="prenume"><br>
+        <label for="email">E-mail</label><br>
+        <input type="email" id="email" name="email"><br>
+        <label for="tel">Telefon</label><br>
+        <input type="tel" id="tel" name="tel"><br>
+    </fieldset>
+   <fieldset>
+    <legend class=align>Informații personale</legend>
+    <label for="sex">Sexul</label>
+    <select id="sex" name="sex" class="select">
+        <option value="f">Feminin</option>
+        <option value="m">Masculin</option>
+    </select><br>
+    <label for="vin">Vinul preferat</label>
+    <input list="wines" name="vin" id="vin">
+    <datalist id="wines">
+        <option value="red"></option>
+        <option value="white"></option>
+        <option value="rose"></option>
+    </datalist><br>
+    <label for="varsta">Vârsta</label><br>
+    <input type="range" min="18" max="90" step="1" id="varsta" name="varsta"><br>
+    <label for="data">Data nașterii</label><br>
+    <input type="date" id="data" name="data"><br>
+    <label for="pp">Adresa paginii personale</label><br>
+    <input type="url" id="pp" name="pp"><br>
+    <label for="desc">Descriere: </label>
+    <textarea id="desc" name="desc" rows="2" cols="10"></textarea><br>
+   </fieldset>
+    <input type="submit"  disabled value="Înregistrează">
+</form>
+<p id="inregistrare"></p>

@@ -1,0 +1,8 @@
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\ActressMas.csproj.CoreCompileInputs.cache
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\ActressMas.exe.config
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\ActressMas.exe
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\ActressMas.pdb
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\FunCs.dll
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\ActressMas.csproj.CopyComplete
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\ActressMas.exe
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\ActressMas.pdb

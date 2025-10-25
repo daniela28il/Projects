@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE persoane SYSTEM "persoane.dtd">
+<persoane>
+    <persoana id="1">
+        <nume>Popescu</nume>
+        <prenume>Ion</prenume>
+        <varsta>23</varsta>
+        <profesie>inginer</profesie>
+        <email>p.ion@gmail.com</email>
+        <adresa>
+            <strada>Strada Arcu</strada>
+            <numar>3</numar>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+    </persoana>
+    <persoana id="2">
+        <nume>Ilincari</nume>
+        <prenume>Daniela</prenume>
+        <varsta>22</varsta>
+        <profesie>student</profesie>
+        <email>daniela.ilincari@gmail.com</email>
+        <adresa>
+            <strada>Bulevardul Decebal</strada>
+            <numar>90</numar>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+    </persoana>
+    <persoana id="3">
+        <nume>Stanescu</nume>
+        <prenume>Andreea</prenume>
+        <varsta>21</varsta>
+        <profesie>student</profesie>
+        <email>leo212850@yahoo.com</email>
+        <adresa>
+            <strada>Bulevardul Chimiei</strada>
+            <numar>75</numar>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+    </persoana>
+    <persoana id="4">
+        <nume>Munteanu</nume>
+        <prenume>Catalin</prenume>
+        <varsta>27</varsta>
+        <profesie>tehnician</profesie>
+        <email>antonDumitru@yahoo.com</email>
+        <adresa>
+            <strada>Bulevardul Alexandru cel Bun</strada>
+            <numar>46</numar>
+            <localitate>Iasi</localitate>
+            <judet>Iasi</judet>
+            <tara>Romania</tara>
+        </adresa>
+    </persoana>
+</persoane>

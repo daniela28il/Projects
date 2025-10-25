@@ -1,0 +1,14 @@
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\CodLicenta.exe.config
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\CodLicenta.exe
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\CodLicenta.pdb
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\FunCs.dll
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\ActressMas.pdb
+D:\licenta\Cod_v1\ActressMas\ActressMas\bin\Debug\ActressMas.exe.config
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\CodLicentaV1.csproj.CoreCompileInputs.cache
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\CodLicentaV1.csproj.CopyComplete
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\CodLicenta.exe
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\CodLicenta.pdb
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\CodLicentaV1.csproj.AssemblyReference.cache
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\LicentaV1.MainForm.resources
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\CodLicentaV1.csproj.GenerateResource.cache
+D:\licenta\Cod_v1\ActressMas\ActressMas\obj\Debug\LicentaV1.AlertForm.resources

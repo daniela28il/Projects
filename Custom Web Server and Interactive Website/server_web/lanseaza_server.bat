@@ -1,0 +1,1 @@
+D:/msys64/mingw64/bin/python.exe D:/an3/Sem2/PW/proiect-1-daniela28il/server_web/server_web.py

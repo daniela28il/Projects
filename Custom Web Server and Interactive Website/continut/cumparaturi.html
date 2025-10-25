@@ -1,0 +1,26 @@
+<section onload="worker()">
+    <form>
+        <h1 class="align">Cumpărături</h1>
+        <label for="nume">Nume</label><br>
+        <input type="text" id="nume" name="nume"><br>
+    
+        <label for="cantitate">Cantitate</label><br>
+        <input type="text" id="cantitate" name="cantitate"><br>
+    
+        <input type="button" onclick="addProdus()" value="Adauga">
+    </form>
+
+    <p class="class-for-paragraph">
+        <label for="store-type-local">Alegeți locul stocării</label><br />
+        <input type="radio" id="store-type-local" checked name="storage-type" value="localStorage"> Local Storage <br />
+        <input type="radio" id="store-type-indexed" name="storage-type" value="indexedDB"> Indexed DB
+    </p>
+
+    <table id="tabela-cumparaturi" class="align">
+        <tr>
+            <td>Id</td>
+            <td>Nume produs</td>
+            <td>Cantitate</td>
+        </tr>
+    </table>
+</section>

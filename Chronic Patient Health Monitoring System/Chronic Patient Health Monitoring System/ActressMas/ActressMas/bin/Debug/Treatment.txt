@@ -1,0 +1,30 @@
+High Blood Pressure
+Treatment: ACE inhibitor, ARB
+Recommendation: less caffeine, low-fat diet, cut salt, cut down on alcohol, be active
+Low Blood Pressure
+Treatment: IV fluids, antibiotics
+Recommendation: increase salt intake, drink more water, Wear compression stockings
+High Heart Rate
+Treatment: atenolol, bisoprolol, metoprolol, ACE inhibitors
+Recommendation: less caffeine and alcohol, more sleep, quit smoking
+Low Heart Rate
+Treatment: IV, atropine
+Recommendation: regular exercise, maintain a healthy weight
+Abnormal Muscular Activity
+Treatment: Steroids or ACE inhibitors, beta blockers
+Recommendation: Exercise, physiotherapy
+Low Oxygen Saturation
+Treatment: diuretics
+Recommendation: use an inhaler with bronchodilators or steroids, use a CPAP to sleep
+High Respiratory Rate
+Treatment: antibiotics, anticoagulants, antihistamines
+Recommendation: use an inhaler, avoid allergens, exercise regularly
+Low Respiratory Rate
+Treatment: oxygen therapy, fluid therapy
+Recommendation: limit alcohol, reduce stress and anxiety, 
+Hyperthermia
+Treatment: paracetamol, ibuprofen
+Recommendation: get lots of rest, drink plenty of fluids
+Hypothermia
+Treatment: external heat, IV fluids, warm oxygen
+Recommendation: dressing in layers, keeping house at a temperature above 20 C, coming inside to warm up

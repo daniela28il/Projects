@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+        <meta charset="utf-8">
+        <title>Wine & Books</title>
+        <link rel="stylesheet" href="css/stil.css" type="text/css"/>
+        <script src="js/script.js"></script>
+    </head>
+
+    <body>
+        <header>
+            <h1>
+                <img src="Images/wine_and_books.jpg" alt="Wine & book image">
+                <span>Wine & Books</span>
+            </h1>
+        </header>
+        <nav>
+               <a onclick="schimbaContinut('acasa')">Acasă</a>
+               <a onclick="schimbaContinut('inregistreaza')">Înregistrare</a>
+               <a onclick="schimbaContinut('video')">Video</a>
+               <a onclick="schimbaContinut('despre')">Despre</a>
+               <a onclick="schimbaContinut('desen')">Desen</a>
+               <a onclick="schimbaContinut('invat', null, 'f')">Învăț</a>
+               <a onclick="schimbaContinut('persoane', 'persoane.js', 'incarcaPersoane')">Persoane</a>
+               <a onclick="schimbaContinut('verifica')">Verifică</a>
+               <a onclick="schimbaContinut('cumparaturi', 'cumparaturi.js', 'worker')">Cumpărături</a>
+        </nav>
+        <main id="continut">
+        </main>
+        <footer>
+            <p>&copy; 2023 Ilincari Daniela</p>
+        </footer>
+    </body>
+</html>

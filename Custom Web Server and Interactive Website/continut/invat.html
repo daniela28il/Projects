@@ -1,0 +1,74 @@
+
+        <aside>
+            <div>
+            <section class="align">
+                <h1>Secțiunea 1</h1>
+                     
+                <p id="timpCurent" ></p>
+                <p id="locatiaCurenta"></p>
+                <p id="adresaURL"></p>
+                <p class="align" id="location"></p>
+            </section>
+            </div>
+                
+            <section class="align">
+                <h1 >Secțiunea 2</h1>
+                <h2 oncontextmenu="draw(this)">
+                <form>
+                   <label for="contur">Culoare contur: </label>
+                   <input type="color" id="contur" name="contur" value="#000000"><br>
+   
+                   <label for="umplere">Culoare umplere: </label>
+                   <input type="color" id="umplere" name="umplere" value="#ff0000"><br>
+   
+                   <input type="submit">
+               </form>
+               <canvas id="Canvas" width="700" height="500" style="border:1px solid #000000;"></canvas>
+               </h2>
+            </section>
+            
+            <section class="align">
+                <h1>Secțiunea 3</h1>
+                <label for="culoare">Culoare linie/coloană: </label>
+                <input type="color" id="culoare" name="culoare" value="#000000"><br>
+
+                <label for="idx">Poziția la care se face înserarea</label>
+                <input type="number" id="idx" min="0" value="0"><br> 
+
+                <input type="submit" id="addLinie" onclick="add()"/>
+                <input type="submit" id="addColoana" onclick="add()"/>
+                <table id="table">
+                    <tr>
+                        <th>Titlu</th>
+                        <th>Autor</th>
+                        <th>Gen</th>
+                        <th>Nota</th>
+                    </tr>
+                    <tr>
+                        <th>La un pas de moarte</th>
+                        <th>Holly Jackson</th>
+                        <th>Crimă</th>
+                        <th>7.0</th>
+                    </tr>
+                    <tr>
+                        <th>Viața invizibilă a lui Addie LaRue</th>
+                        <th>V.E.Schwab</th>
+                        <th>Ficțiune</th>
+                        <th>8.5</th>
+                    </tr>
+                    <tr>
+                        <th>Pacienta tăcută</th>
+                        <th>Alex Michalides</th>
+                        <th>Mister</th>
+                        <th>8.5</th>
+                    </tr>
+                    <tr>
+                        <th>Jocurile moștenirii</th>
+                        <th>Jennifer Lynn Barnes</th>
+                        <th>Acțiune</th>
+                        <th>9.5</th>
+                    </tr>
+                </table>
+            </section>
+             
+        </aside>
